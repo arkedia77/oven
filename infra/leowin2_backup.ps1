@@ -3,6 +3,7 @@
 # 실행: 예약 작업(매일 04:00) 또는 수동 `powershell -NoProfile -File C:\scripts\leowin2_backup.ps1 [-DryRun]`
 # 삭제 방어는 NAS 스냅샷이 맡는다 — robocopy /MIR 은 «최신 동기»만 (원본 삭제가 사본에도 번진다).
 # 로그·결과는 C: 가 아니라 NAS 쪽에 쓴다(성공도 기록 — 성공 0 줄 = 「안 돌았다」).
+[CmdletBinding()]   # 11-27: 모르는 인자(예: ssh·cmd 로 붙은 '-DryRun;')를 조용히 \$args 로 흘리지 않고 오류로 — 없으면 DryRun 의도가 실실행 됨(11-13 leowin2 실례 · 11-27 재현)
 param([switch]$DryRun)
 $ErrorActionPreference = 'Stop'
 

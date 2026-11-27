@@ -4,6 +4,7 @@
 # 삭제 방어는 NAS 스냅샷이 맡는다 — robocopy /MIR 은 «최신 동기»만 (원본 삭제가 사본에도 번진다).
 # 로그·결과는 C: 가 아니라 NAS 쪽에 쓴다(성공도 기록 — 성공 0 줄 = 「안 돌았다」).
 # leowin2 판과 다른 점: «확실히 지킬 것만»(LEO 10-04) → 루트 전체가 아니라 manifest «포함» 경로만 · RVC 는 파일 패턴 지정(Files).
+[CmdletBinding()]   # 11-27: 모르는 인자(예: ssh·cmd 로 붙은 '-DryRun;')를 조용히 \$args 로 흘리지 않고 오류로 — 없으면 DryRun 의도가 실실행 됨(11-13 leowin2 실례 · 11-27 재현)
 param([switch]$DryRun, [int]$Ipg = 0)   # -Ipg = robocopy /IPG(패킷 간 ms). leowin 은 USB 무선(10-06 실측 Realtek 8812BU) — 첫 ≈230GB 가 다른 사용을 막으면 지정
 $ErrorActionPreference = 'Stop'
 
