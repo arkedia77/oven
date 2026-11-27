@@ -10,13 +10,13 @@
 | `E:\사진` | 7.7GB | 사진 |
 | `E:\어머니 사진 백업` | 0.7GB | 가족 사진 |
 | `E:\leo1_backup` · `E:\backup_c` · `E:\temp_keygen` | <0.1GB | 작음 — 포함 |
-| `C:\RVC\logs\{gummy,sung_sikyung}`의 `*_e_*s.pth`·`*.index`·`config.json`·`model_info.json`·`training_data.json` | ≈1.3GB | 학습된 목소리 모델 유일본(재다운로드 불가) — 3070 224405 제보·oven 실측 22:4x. ★leowin gummy = 40k · leowin2 gummy = 48k 비교 쌍[vocia 추정·A-244 폴더명] — 둘 다 보관 |
+| `E:\moved_from_C_20261127\RVC_logs\{gummy,sung_sikyung}`(11-27 전 `C:\RVC\logs` · hf 청 C: 정리)의 `*_e_*s.pth`·`*.index`·`config.json`·`model_info.json`·`training_data.json` | ≈1.3GB | 학습된 목소리 모델 유일본(재다운로드 불가) — 3070 224405 제보·oven 실측 22:4x. ★leowin gummy = 40k · leowin2 gummy = 48k 비교 쌍[vocia 추정·A-244 폴더명] — 둘 다 보관 |
 - `E:\comfyui_out` — 이미지 상시 서버 산출(hf-playground 224521 ⒜ · **/E 복사만, /MIR 아님** — leowin 에서 지워도 NAS 사본 남음 · archy2 studio-data 백업 0 ⇒ 유일한 두 번째 사본) · 10-26 22:47 첫 사본 401파일 0.48GB
 
 ## 제외(백업만 안 함 · leowin 에서 지우는 것 아님)
 | 경로 | 크기 | 사유 |
 |---|---|---|
-| `C:\RVC\logs\gummy\G_*·D_*.pth` | ≈13GB | 학습 재개 전용 — vocia 224705 동의 |
+| `E:\moved_from_C_20261127\RVC_logs\gummy\G_*·D_*.pth` | ≈13GB | 학습 재개 전용 — vocia 224705 동의 |
 | `E:\archive\switch` | 2,166GB | 게임 덤프 — 재획득 |
 | `E:\archive\vsti` | 771GB | 가상악기 설치본 — 재다운로드 |
 | `E:\exist\음악` · `기타 백업` · `동영상` | 598·416·154GB | LEO 「백업할 정도 아님」 |

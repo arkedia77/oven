@@ -13,6 +13,7 @@ $CredBin = 'C:\ProgramData\oven_backup\leowin_bk.bin'   # DPAPI LocalMachine 암
 $BkUser  = 'leowin_bk'
 $Stamp   = Get-Date -Format 'yyyyMMdd_HHmmss'
 
+# 11-27 RVC logs 원본이 C: → E:\moved_from_C_20261127\RVC_logs 로 옮겨짐(hf 청 · LEO «응») — Name 그대로라 NAS 사본 자리 불변.
 # manifest «포함»과 1:1. Files 가 있으면 그 패턴만 복사(없으면 전체).
 $RvcFiles = @('*e_*s.pth','*.index','config.json','model_info.json','training_data.json')   # 실제 이름 = gummy_100e_4500s.pth 꼴(10-06 실측)
 $RvcXD    = @('eval','extracted','f0','f0_voiced','sliced_audios','sliced_audios_16k')
@@ -23,8 +24,8 @@ $Jobs = @(
   @{ Src='E:\leo1_backup';       Name='E_leo1_backup';     XD=@(); XF=@() },
   @{ Src='E:\backup_c';          Name='E_backup_c';        XD=@(); XF=@() },
   @{ Src='E:\temp_keygen';       Name='E_temp_keygen';     XD=@(); XF=@() },
-  @{ Src='C:\RVC\logs\gummy';        Name='RVC_logs_gummy';        Files=$RvcFiles; XD=$RvcXD; XF=@('G_*.pth','D_*.pth') },   # G/D 제외 = vocia 224705 동의
-  @{ Src='C:\RVC\logs\sung_sikyung'; Name='RVC_logs_sung_sikyung'; Files=$RvcFiles; XD=$RvcXD; XF=@('G_*.pth','D_*.pth') },
+  @{ Src='E:\moved_from_C_20261127\RVC_logs\gummy';        Name='RVC_logs_gummy';        Files=$RvcFiles; XD=$RvcXD; XF=@('G_*.pth','D_*.pth') },   # G/D 제외 = vocia 224705 동의
+  @{ Src='E:\moved_from_C_20261127\RVC_logs\sung_sikyung'; Name='RVC_logs_sung_sikyung'; Files=$RvcFiles; XD=$RvcXD; XF=@('G_*.pth','D_*.pth') },
   @{ Src='E:\comfyui_out';       Name='E_comfyui_out';     XD=@(); XF=@(); NoMir=$true }   # 이미지 상시 서버 산출 · hf-playground 224521 ⒜ · /E(/MIR 아님) = leowin 에서 지워도 NAS 사본 남음 · archy2 studio-data 백업 0 이라 유일한 두 번째 사본
 )
 
