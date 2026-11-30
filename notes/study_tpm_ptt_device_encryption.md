@@ -9,7 +9,7 @@
 - 원문에 없음: 제자리 업그레이드(22631→26200)에서 시작하는지를 직접 적은 문장. 검색 요약의 2차 보도는 엇갈림.
 - ASRock FAQ 500 = 봇 차단으로 원문 못 봄. 검색 요약(2차): 300 시리즈 B360 PTT 지원 · CSM 끄기 권고 · 켜는 자리 F2 → Advanced → Security → Intel Platform Trust Technology. P4.20 화면에서 이름이 같은지는 현장 확인.
 
-## 실측 (leowin · 읽기만 · 11-30 18:0x)
+## 실측 (leowin · 읽기만 · 11-30 17:5x)
 | 항목 | 값 |
 |---|---|
 | BitLocker C:·E: | 둘 다 FullyDecrypted · 키 보호기 없음 |
