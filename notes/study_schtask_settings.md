@@ -33,3 +33,11 @@
 - 267014 ↔ 10-31 ComfyUI 72h 정지·PT0S 적용(11-02) 뒤 재발 없음 — 실측 일치.
 - 267009 ↔ 11-05 State=Running — 실측 일치.
 - 0x8004131F 는 관측 없음(문서 기억만).
+
+## 덧붙임 2026-12-01 — ② 적용 스크립트(leowin_backup_ptt12.sh)의 빈칸 (Microsoft Learn 원문)
+- Set-ScheduledTask: `-Password` «is ignored for the well-known system accounts»(NT AUTHORITY\SYSTEM 등) · 실행 중이어도 정의를 바꿀 수 있음 · Task Scheduler 보안 문서: Administrators 는 «read, update, delete, and run any tasks»(DACL 을 바꾸지 않은 기본값) ⇒ SYSTEM 작업에 먹을 것으로 봄(문서 근거 · 실행은 아직 0 — LEO 손).
+- ExecutionTimeLimit: 기본 72시간 뒤 멈춤 · PT0S = 무제한.
+- ★StartWhenAvailable 비고: «applies only to time-based tasks with an **end boundary** or time-based tasks that are set to **repeat infinitely**» · 켜져 있으면 놓친 실행은 기본 10분 뒤 시작.
+  - 실측: 두 대 OvenBackupDaily 트리거 = StartBoundary + DaysInterval 1 · EndBoundary 없음. 매일 트리거가 «repeat infinitely» 에 드는지는 문장만으로 못 정함.
+  - leowin2 는 SWA=true 지만 결과 줄에서 기계가 꺼져 놓친 밤이 없어 따라잡기 실례 0(11-12·13 은 NAS 주소 탓 FAIL 이라 해당 없음). TaskScheduler/Operational 로그는 두 대 다 꺼짐.
+  - ⇒ ② 에서 PT12H 는 효과 분명, SWA=True 는 **해 없음·효과 미확정**.
