@@ -30,6 +30,7 @@
 | `C:\RVC\.venv` · `venv` · `env` · `.uvcache` · `.pipcache` · `rvc\models` · `Applio\rvc\models` · `Applio\.git` · `ffmpeg_temp` · 이름으로(어느 깊이든) `sliced_audios`·`sliced_audios_16k`·`f0`·`f0_voiced`·`extracted`·`eval`·`__pycache__` | vocia | 재설치·재다운로드·전처리 재생성 · ⚠11-02 정정: 전처리 폴더는 그전까지 `C:\RVC\f0` 처럼 루트 경로로만 빠졌음(기재와 실제 불일치) → XDN(이름) 으로 수리 |
 | `C:\RVC\logs\*\G_*.pth` · `D_*.pth` | vocia | ⚠NAS 이관(이제 oven 몫, vocia 224705)이 끝난 뒤부터 제외 — 그 전엔 포함. 첫 백업이 NAS에 사본을 만듦 → 대조 후 C: 삭제는 win_remote_delete 드라이런→kee→LEO |
 | `C:\amt_tools\hitmaking_gpu\venv` · `venv` · `omnizart_env` · `YourMT3*` · `hf_cache` · `test_audio` · `SongFormer`(단 `*.log`는 포함) | hitmaking | 재설치·공개 저장소·가중치 |
+| `C:\vocia`(전체 · 잡에 없음) | vocia(12-01 14:31 «없음») | vocia 가 작은 산출물·어댑터·기록 약 0.3GB 를 reklcli:~/projects/vocia-work/leowin2_copy_20261201/ 로 복사(830개 sha256 · 어댑터 3개 앞16 일치 · 나머지 복사분 sha 미대조 — vocia 값 · oven 재현 0) · 복사 안 한 것 = out_lora_t1·t1b 합친 모델 조각(비트 동일 재생성 보장 없음)·공개 자료·venv·모델 · ⚠견줌은 이름·크기 · reklcli 쪽 백업 여부 미확인 · 12-01 14:31 뒤 새 산출물(Drama-3 d3 등)은 이 판정 밖 |
 | 공통 | — | `AppData\Local\Temp` · `INetCache` |
 
 ## 지킬 것(유일본 — 검증 시 표본 해시 대상)
